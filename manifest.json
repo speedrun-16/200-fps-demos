@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-11-20T18:00:00.653Z",
+  "updatedAt": "2026-11-22T18:00:05.303Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -524,6 +524,12 @@
       "best": 14368,
       "at": "2026-05-24T14:41:49Z",
       "manifest": "maps/speedrun_wander/manifest.json"
+    },
+    "speedrun_emevaelx3": {
+      "n": 1,
+      "best": 75627,
+      "at": "2026-11-22T14:30:22.000Z",
+      "manifest": "maps/speedrun_emevaelx3/manifest.json"
     },
     "speedrun_yagrehsart_fix": {
       "n": 2,

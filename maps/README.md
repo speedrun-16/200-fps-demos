@@ -6,9 +6,9 @@ Map-level archive directory for the 200 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 134 |
-| Archived PBs | 233 |
-| Latest Update | 2026-11-20 |
+| Maps | 135 |
+| Archived PBs | 234 |
+| Latest Update | 2026-11-22 |
 
 ## Structure
 

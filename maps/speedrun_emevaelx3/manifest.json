@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_emevaelx3",
+  "updatedAt": "2026-11-22T18:00:05.303Z",
+  "runs": [
+    {
+      "uid": "0GDAVKUW6",
+      "rid": 98643,
+      "hash": "f2b0353d4545260814a62f9cf27d43df63b07e05f0eea316ed71156d19b78040",
+      "t": 75627,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-11-22T14:30:22.000Z",
+      "zip": "00075627_STEAM_0_1_87291981_20261122-143022.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_emevaelx3-20261122-#0GDAVKUW6.dem",
+          "off": 72,
+          "size": 580850
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_emevaelx3-20261122-#0GDAVKUW6.analysis.json",
+          "off": 581004,
+          "size": 1569922
+        },
+        {
+          "type": "replay",
+          "name": "98643.replay.xz",
+          "off": 2150971,
+          "size": 221636
+        }
+      ]
+    }
+  ]
+}
