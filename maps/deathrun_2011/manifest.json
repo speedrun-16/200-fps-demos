@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_2011",
+  "updatedAt": "2026-12-07T00:00:08.487Z",
+  "runs": [
+    {
+      "uid": "SK2IV23LQ",
+      "rid": 99418,
+      "hash": "09c23db592e1b177fdadfbbef08ec001ca814fd95f38ca0d165975e3cad4e62b",
+      "t": 15095,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-06T21:16:57.000Z",
+      "zip": "00015095_STEAM_0_1_535992651_20261206-211657.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_2011-20261206-#SK2IV23LQ.dem",
+          "off": 67,
+          "size": 172682
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_2011-20261206-#SK2IV23LQ.analysis.json",
+          "off": 172826,
+          "size": 315106
+        },
+        {
+          "type": "replay",
+          "name": "99418.replay.xz",
+          "off": 487977,
+          "size": 47024
+        }
+      ]
+    }
+  ]
+}
