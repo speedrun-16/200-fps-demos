@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-12-07T00:00:08.487Z",
+  "updatedAt": "2026-12-20T18:00:04.357Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -392,6 +392,12 @@
       "best": 12956,
       "at": "2026-11-20T15:49:14.000Z",
       "manifest": "maps/speedrun_tr/manifest.json"
+    },
+    "bhop_avantura": {
+      "n": 1,
+      "best": 19331,
+      "at": "2026-12-20T17:55:01.000Z",
+      "manifest": "maps/bhop_avantura/manifest.json"
     },
     "speedrun_runners": {
       "n": 5,
