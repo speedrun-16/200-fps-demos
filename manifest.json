@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-12-27T00:00:00.761Z",
+  "updatedAt": "2026-12-27T12:00:00.463Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -537,6 +537,12 @@
       "at": "2026-07-27T20:14:49.000Z",
       "manifest": "maps/speedrun_small_white/manifest.json"
     },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 36111,
+      "at": "2026-12-27T10:13:39.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
+    },
     "speedrun_wampirex": {
       "n": 1,
       "best": 8113,
@@ -557,8 +563,8 @@
     },
     "speedrun_stref_amazon": {
       "n": 1,
-      "best": 18308,
-      "at": "2026-12-23T19:28:03.000Z",
+      "best": 18189,
+      "at": "2026-12-27T10:53:33.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "deathrun_2011": {
