@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-12-24T00:00:01.601Z",
+  "updatedAt": "2026-12-27T00:00:00.761Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -369,6 +369,12 @@
       "at": "2025-12-09T15:03:10Z",
       "manifest": "maps/speedrun_eliterunnerz/manifest.json"
     },
+    "deathrun_projetocs2": {
+      "n": 1,
+      "best": 17747,
+      "at": "2026-12-26T20:17:06.000Z",
+      "manifest": "maps/deathrun_projetocs2/manifest.json"
+    },
     "speedrun_evidenz2": {
       "n": 1,
       "best": 23132,
@@ -632,6 +638,12 @@
       "best": 15593,
       "at": "2025-11-12T22:08:01Z",
       "manifest": "maps/speedrun_chemicalz/manifest.json"
+    },
+    "speedrun_azura": {
+      "n": 1,
+      "best": 40745,
+      "at": "2026-12-26T19:54:54.000Z",
+      "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_noob3": {
       "n": 1,
