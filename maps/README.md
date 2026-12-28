@@ -8,7 +8,7 @@ Map-level archive directory for the 200 FPS category.
 | :-- | --: |
 | Maps | 143 |
 | Archived PBs | 242 |
-| Latest Update | 2026-12-27 |
+| Latest Update | 2026-12-28 |
 
 ## Structure
 

@@ -1,33 +1,33 @@
 {
   "map": "speedrun_azura",
-  "updatedAt": "2026-12-27T00:00:00.761Z",
+  "updatedAt": "2026-12-28T18:00:00.086Z",
   "runs": [
     {
-      "uid": "CINCKJMVC",
-      "rid": 102044,
-      "hash": "20a7c3be8c30b715576e9acf0a00f9c50e3db9381167784b4c9bd6664af93fba",
-      "t": 40745,
+      "uid": "7J2Q3UKDX",
+      "rid": 102537,
+      "hash": "b95e57c7d87a9daa4827b20ad81725da79bd14e1011fe16fff1b2976ab73551e",
+      "t": 39608,
       "sid": "STEAM_0:1:87291981",
-      "at": "2026-12-26T19:54:54.000Z",
-      "zip": "00040745_STEAM_0_1_87291981_20261226-195454.zip",
+      "at": "2026-12-28T16:38:54.000Z",
+      "zip": "00039608_STEAM_0_1_87291981_20261228-163854.zip",
       "files": [
         {
           "type": "dem",
-          "name": "speedrun_azura-20261226-#CINCKJMVC.dem",
+          "name": "speedrun_azura-20261228-#7J2Q3UKDX.dem",
           "off": 68,
-          "size": 362406
+          "size": 341942
         },
         {
           "type": "analysis",
-          "name": "speedrun_azura-20261226-#CINCKJMVC.analysis.json",
-          "off": 362552,
-          "size": 50798
+          "name": "speedrun_azura-20261228-#7J2Q3UKDX.analysis.json",
+          "off": 342088,
+          "size": 48481
         },
         {
           "type": "replay",
-          "name": "102044.replay.xz",
-          "off": 413396,
-          "size": 127652
+          "name": "102537.replay.xz",
+          "off": 390615,
+          "size": 124020
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-12-27T12:00:00.463Z",
+  "updatedAt": "2026-12-28T18:00:00.744Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -539,8 +539,8 @@
     },
     "speedrun_solivore": {
       "n": 1,
-      "best": 36111,
-      "at": "2026-12-27T10:13:39.000Z",
+      "best": 35358,
+      "at": "2026-12-28T17:17:19.000Z",
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
@@ -647,8 +647,8 @@
     },
     "speedrun_azura": {
       "n": 1,
-      "best": 40745,
-      "at": "2026-12-26T19:54:54.000Z",
+      "best": 39608,
+      "at": "2026-12-28T16:38:54.000Z",
       "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_noob3": {
