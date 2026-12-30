@@ -1,7 +1,7 @@
 {
   "category": 3,
   "categoryName": "200 FPS",
-  "updatedAt": "2026-12-28T18:00:00.744Z",
+  "updatedAt": "2026-12-30T18:00:00.175Z",
   "maps": {
     "speedrun_blue": {
       "n": 2,
@@ -134,6 +134,12 @@
       "best": 9402,
       "at": "2026-05-15T18:59:45Z",
       "manifest": "maps/speedrun_outside_estonia/manifest.json"
+    },
+    "speedrun_ephemera": {
+      "n": 1,
+      "best": 20980,
+      "at": "2026-12-30T15:38:25.000Z",
+      "manifest": "maps/speedrun_ephemera/manifest.json"
     },
     "speedrun_artakey_no_ramp": {
       "n": 1,

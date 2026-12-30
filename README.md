@@ -6,9 +6,9 @@ Personal best demo archive for the 200 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 143 |
-| Archived PBs | 242 |
-| Latest Update | 2026-12-28 |
+| Maps | 144 |
+| Archived PBs | 243 |
+| Latest Update | 2026-12-30 |
 
 ## Structure
 
