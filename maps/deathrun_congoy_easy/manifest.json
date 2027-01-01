@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_congoy_easy",
+  "updatedAt": "2027-01-01T18:00:00.247Z",
+  "runs": [
+    {
+      "uid": "ZXGJHIQQM",
+      "rid": 59313,
+      "hash": "18c3b0f9e91e751fd1a6e4c54f6cadb70114d7698f8c5ccbf58fbaf90d1bbcc9",
+      "t": 13512,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-05-31T19:59:32.000Z",
+      "zip": "00013512_STEAM_0_1_87291981_20260531-195932.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_congoy_easy-20260531-#ZXGJHIQQM.dem",
+          "off": 74,
+          "size": 138630
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_congoy_easy-20260531-#ZXGJHIQQM.analysis.json",
+          "off": 138788,
+          "size": 22280
+        },
+        {
+          "type": "replay",
+          "name": "59313.replay.xz",
+          "off": 161113,
+          "size": 46712
+        }
+      ]
+    }
+  ]
+}

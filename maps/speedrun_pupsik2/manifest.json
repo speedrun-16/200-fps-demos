@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_pupsik2",
+  "updatedAt": "2027-01-01T18:00:00.422Z",
+  "runs": [
+    {
+      "uid": "SZPVOV94D",
+      "rid": 85535,
+      "hash": "f3a2b11d28f85c0c218b08b5d21f39cfa3a2aa9eebccd72fce8207f94d867ab5",
+      "t": 10635,
+      "sid": "STEAM_0:1:780576434",
+      "at": "2026-08-21T21:19:36.000Z",
+      "zip": "00010635_STEAM_0_1_780576434_20260821-211936.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_pupsik2-20260821-#SZPVOV94D.dem",
+          "off": 70,
+          "size": 135032
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_pupsik2-20260821-#SZPVOV94D.analysis.json",
+          "off": 135182,
+          "size": 22594
+        },
+        {
+          "type": "replay",
+          "name": "85535.replay.xz",
+          "off": 157821,
+          "size": 36796
+        }
+      ]
+    }
+  ]
+}
